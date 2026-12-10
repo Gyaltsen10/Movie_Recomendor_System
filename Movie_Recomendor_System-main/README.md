@@ -11,7 +11,8 @@ You pick a movie and the system suggests 5 similar ones. It uses the TMDB 5000 d
 Python, Pandas, NLTK, Scikit-learn (vectorisation and cosine similarity), Streamlit (web app), TMDB API (posters)
 
 ## My role (Pasang)
-- [write what YOU did, e.g. data cleaning, feature engineering, the similarity model, the web interface]
+Cleaned and merged the TMDB movies and credits datasets, and built the combined "tags" text (genres, keywords, cast, crew, overview) for each movie.
+- Built the TF-IDF and cosine similarity model that returns the top 5 recommendations, and tested its results.
 
 ## How to run
 1. pip install -r requirements.txt
